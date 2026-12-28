@@ -72,6 +72,8 @@ cmake --build build --parallel
 ctest --test-dir build --output-on-failure   # run the 131 tests
 ```
 
+The first configure downloads GoogleTest, so it needs an internet connection. Try a text file of a few kilobytes: the archive has a fixed header, so a file of a few bytes comes out larger than it went in.
+
 ## The team
 
 Course UE24CS341A, Software Engineering, PES University. Two sprints, with an SRS, an architecture document, a test plan and a traceability report written alongside the code.
